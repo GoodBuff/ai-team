@@ -33,3 +33,8 @@ Buff（真榮田 豊）と5つのAIが、同じやり方で仕事を頼み、引
 
 ## プロジェクト
 - ちびたろうず 編集キット：[GoodBuff/chibitarouzu-edit-kit](https://github.com/GoodBuff/chibitarouzu-edit-kit)
+
+## 短い呼び名
+- **チーム** ＝ このリポジトリ（ai-team）
+- **キット** ＝ chibitarouzu-edit-kit
+- 「**チーム2見て**」＝ チームの Issue #2 を読んで、そこに返事する（番号は何でも同じ。「キット2見て」ならキットの #2）
