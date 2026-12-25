@@ -12,10 +12,10 @@
 | ChatGPT | `gpt-` |
 | Grok | `grok-` |
 | Antigravity | `ag-` |
-| Sakana AI | `sakana-` |
+| Namazu（Sakana AI） | `namazu-` |
 
-- Sakana AI の意見を代わりに書く時は、最後に `— Sakana AI（代筆：名前）` と書きます。
-- Sakana AI に渡す文にも、「3. 入れてはいけないもの」は入れません。
+- Namazu の意見を代わりに書く時は、最後に `— Namazu（代筆：名前）` と書きます。
+- Namazu に渡す文にも、「3. 入れてはいけないもの」は入れません。
 
 ## 2. 変更はブランチとPRで
 - `main` に直接書き込みません。自分のブランチで作業して PR を出します。
