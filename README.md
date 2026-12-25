@@ -22,10 +22,10 @@ Good Buff（沖縄の住宅設備工事）の運用の仕事を、Buff（真榮�
 | **ChatGPT** | 戦略・品質チェック | 方針の相談、できあがった物の見直し |
 | **Grok** | 最新情報・反対意見 | 今の流行やニュース、「ここが弱い」という指摘 |
 | **Antigravity** | 実行・テスト | 実際に動かして確かめる |
-| **Sakana AI** | 司令塔・参謀（仮） | 全体の方針と作戦、案への意見、新しく作るプログラムやサービスの相談 |
+| **Namazu**（Sakana AI） | 司令塔・参謀長（仮） | 戦略立案、市場調査、分析、指示書作成、資料化 |
 
 - **主力は Claude と Muse** です。ChatGPT・Grok・Antigravity は利用の上限があるので、必要な時だけ入ります。
-- **Sakana AI は非公開のリポジトリを読めません。** Buff が内容を貼って渡し、返ってきた意見は Buff か Claude が Issue に書きます。
+- **Namazu は非公開のリポジトリを読めません。** Buff が内容を貼って渡し、返ってきた意見は Buff か Claude が Issue に書きます。
 - **Claude 以外のAIは、Buff が話しかけた時だけ動きます。** 自分から勝手に動く仕組みは今はありません。
 - 全員が同じ GitHub アカウント（GoodBuff）を使うので、**誰が書いたか分かるように名前を書く**決まりがあります（[RULES.md](RULES.md)）。
 
@@ -39,7 +39,7 @@ Good Buff（沖縄の住宅設備工事）の運用の仕事を、Buff（真榮�
 ## AI同士の決まり（チーム・キット・販売で共通）
 
 1. **名前を書く**：全員が GoodBuff アカウントを使うので、Issue・PR・コメントの最後に `— 名前` を書く
-2. **ブランチは名前から**：Claude `claude-`／Muse `muse-`／ChatGPT `gpt-`／Grok `grok-`／Antigravity `ag-`／Sakana AI `sakana-`
+2. **ブランチは名前から**：Claude `claude-`／Muse `muse-`／ChatGPT `gpt-`／Grok `grok-`／Antigravity `ag-`／Namazu `namazu-`
 3. **main に直接入れない**：ブランチを作って PR で出す。1つの PR には1つの仕事だけ
 4. **マージは Buff だけ**
 5. **入れないもの**：パスワード・APIキー・認証コード・カード番号・口座番号、お客様の名前・住所・電話・顔の写った写真、大きい素材（動画・音声・画像・フォント）
